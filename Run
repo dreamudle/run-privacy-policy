@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Run</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f5fa;
+    color: #222;
+    line-height: 1.7;
+}
+header {
+    background: #172554;
+    color: white;
+    padding: 55px 20px;
+    text-align: center;
+}
+header h1 { font-size: 42px; margin: 0; }
+header p { color: #cbd5e1; }
+main {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px #00000010;
+}
+h2 { color: #1e3a8a; margin-top: 30px; }
+a { color: #2563eb; }
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+@media(max-width:600px) {
+    main { margin: 15px; padding: 22px; }
+    header h1 { font-size: 34px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>RUN</h1>
+    <p>Privacy Policy</p>
+</header>
+
+<main>
+    <p><strong>Last updated:</strong> December 10, 2026</p>
+
+    <h2>1. Introduction</h2>
+    <p>
+    Welcome to Run, a mobile game developed by dreamudle.
+    This Privacy Policy explains how information may be
+    collected and processed when you use the game.
+    </p>
+
+    <h2>2. Information Collection</h2>
+    <p>
+    Run integrates Google Mobile Ads SDK. Through this
+    service, certain information may be collected,
+    including IP address, device identifiers, advertising
+    identifiers, interaction with advertisements,
+    diagnostic data and performance information.
+    </p>
+
+    <h2>3. Advertising Services</h2>
+    <p>
+    The game uses Google AdMob to display advertisements.
+    These may include:
+    </p>
+    <ul>
+        <li>Banner advertisements.</li>
+        <li>Interstitial advertisements.</li>
+        <li>Rewarded video advertisements.</li>
+    </ul>
+    <p>
+    Google may process information to deliver ads,
+    measure advertising performance and prevent fraud.
+    </p>
+
+    <h2>4. Third-Party Services</h2>
+    <p>
+    Run uses Google AdMob, a third-party advertising
+    platform. Its data practices are governed by Google's
+    own privacy policies.
+    </p>
+    <p>
+    <a href="https://policies.google.com/privacy">
+    Google Privacy Policy</a>
+    </p>
+    <p>
+    <a href="https://policies.google.com/technologies/ads">
+    Google Advertising Policies</a>
+    </p>
+
+    <h2>5. Data Security</h2>
+    <p>
+    Google Mobile Ads SDK uses security measures to
+    protect information during transmission. Data
+    handling by third-party services is subject to
+    their respective policies.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+    The game does not intentionally request personal
+    information directly from players. Advertising
+    settings and applicable age-related requirements
+    must be configured according to the intended
+    audience and applicable regulations.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+    This Privacy Policy may be updated when the game
+    or its services change. Updated versions will be
+    published on this page.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+    For questions about this Privacy Policy, contact
+    the developer through the following GitHub profile:
+    <a href="https://github.com/dreamudle">
+    github.com/dreamudle</a>
+    </p>
+</main>
+
+<footer>
+    © 2026 Run. All rights reserved.
+</footer>
+
+</body>
+</html>
